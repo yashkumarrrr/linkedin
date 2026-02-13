@@ -1,0 +1,38 @@
+{
+  "name": "early-hiring-signal-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Early Hiring Signal AI SaaS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "scheduler": "node scheduler.js",
+    "setup-db": "psql -U postgres -d hiring_signals -f ../database/schema.sql",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "hiring",
+    "jobs",
+    "ai",
+    "saas"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.6.2",
+    "express-rate-limit": "^7.1.5",
+    "node-cron": "^3.0.3",
+    "cheerio": "^1.0.0-rc.12",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
